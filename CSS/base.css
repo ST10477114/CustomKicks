@@ -1,0 +1,30 @@
+/* base.css */
+@import url('variables.css');
+
+/* Base Typography */
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-size: var(--text-base);
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--background-light);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Typography Scale */
+h1 { font-size: var(--text-4xl); font-weight: 700; line-height: 1.2; margin-bottom: var(--space-lg); }
+h2 { font-size: var(--text-3xl); font-weight: 600; line-height: 1.3; margin-bottom: var(--space-md); }
+h3 { font-size: var(--text-2xl); font-weight: 600; line-height: 1.4; margin-bottom: var(--space-sm); }
+h4 { font-size: var(--text-xl); font-weight: 600; line-height: 1.4; }
+h5 { font-size: var(--text-lg); font-weight: 600; line-height: 1.5; }
+h6 { font-size: var(--text-base); font-weight: 600; line-height: 1.5; }
+
+p { margin-bottom: var(--space-md); }
+
