@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Sitemap
+Sitemap: https://customkicks.co.za/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 1
+
+# CustomKicks SEO
+User-agent: Googlebot
+Allow: /
+Disallow: /none
+
+User-agent: Bingbot
+Allow: /
+Disallow: /none

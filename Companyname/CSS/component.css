@@ -1,0 +1,101 @@
+/* components.css */
+@import url('variables.css');
+
+/* Navigation Container - Side by side layout */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-2xl);
+    padding: 0 var(--space-xl);
+    background: var(--background-dark);
+}
+
+/* Video styling for side-by-side layout */
+.navbar video {
+    width: 300px;
+    height: 180px;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    flex-shrink: 0;
+}
+
+/* Navigation menu - Ensure links are visible */
+.navbar ul {
+    display: flex;
+    gap: var(--space-lg);
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    flex: 1;
+}
+
+.navbar a {
+    color: var(--text-light) !important; /* Force white color */
+    font-size: var(--text-base);
+    font-weight: 600; /* Make text bolder */
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-normal);
+    position: relative;
+    white-space: nowrap;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5); /* Add text shadow for better visibility */
+}
+
+/* Active state */
+.navbar a.active {
+    color: var(--primary-color) !important;
+    background: rgba(255, 255, 255, 0.15);
+    font-weight: 700;
+}
+
+/* Hover states */
+.navbar a:hover {
+    color: var(--primary-color) !important;
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+.navbar a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--primary-color);
+    transition: all var(--transition-normal);
+    transform: translateX(-50%);
+}
+
+.navbar a:hover::after,
+.navbar a.active::after {
+    width: 80%;
+}
+
+/* Ensure header background is dark enough */
+header {
+    background: var(--background-dark) !important;
+    color: var(--text-light) !important;
+}
+
+/* Buttons */
+.btn, button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-color);
+    color: var(--text-light);
+    border: none;
+    padding: var(--space-sm) var(--space-lg);
+    font-size: var(--text-base);
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+}
+
+.btn:hover, button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 49, 49, 0.3);
+}

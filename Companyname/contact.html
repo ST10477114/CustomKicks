@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+</head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - CustomKicks | Get Your Sneakers Customized</title>
+    <meta name="description" content="Contact CustomKicks for premium sneaker customization services. Get in touch for custom designs, restoration, and personalized sneaker art in Johannesburg.">
+    <meta name="keywords" content="contact custom kicks, sneaker customization johannesburg, shoe restoration south africa, custom sneakers contact">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="./CSS/reset.css">
+    <link rel="stylesheet" href="./CSS/variables.css">
+    <link rel="stylesheet" href="./CSS/base.css">
+    <link rel="stylesheet" href="./CSS/layout.css">
+    <link rel="stylesheet" href="./CSS/component.css">
+    <link rel="stylesheet" href="./CSS/contact.css">
+    <link rel="stylesheet" href="./CSS/forms.css">
+    <link rel="stylesheet" href="./CSS/map.css">
+    <link rel="stylesheet" href="./CSS/search.css">
+    <link rel="stylesheet" href="./CSS/responsive.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <video src="./Images/contact us.mp4" autoplay loop controls muted></video>
+            <h1>Contact CustomKicks</h1>
+            <ul>
+                <li><a href="./Index.html">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./Gallery.html">Gallery</a></li>
+                <li><a href="./News.html">News</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="main-content">
+        <div class="container">
+            <!-- Business Information -->
+            <div class="business-info">
+                <h2>Get In Touch</h2>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <h3>📍 Our Location</h3>
+                        <p>123 Sneaker Street<br>Fashion District<br>Johannesburg, 2000<br>South Africa</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📞 Contact Info</h3>
+                        <p><strong>Phone:</strong> +27 71 234 5678</p>
+                        <p><strong>Email:</strong> info@customkicks.co.za</p>
+                        <p><strong>WhatsApp:</strong> +27 71 234 5678</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>🕒 Business Hours</h3>
+                        <p><strong>Mon - Fri:</strong> 9:00 AM - 6:00 PM</p>
+                        <p><strong>Saturday:</strong> 10:00 AM - 4:00 PM</p>
+                        <p><strong>Sunday:</strong> Closed</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Map -->
+            <div id="map-container">
+                <!-- Map will be loaded by JavaScript -->
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-section">
+                <form id="contact-form" class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    
+                    <div class="form-group">
+                        <label for="name">Your Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+27 71 234 5678">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service-type">Service Interested In</label>
+                        <select id="service-type" name="service-type">
+                            <option value="">Select a service</option>
+                            <option value="custom-design">Custom Sneaker Design</option>
+                            <option value="restoration">Sneaker Restoration</option>
+                            <option value="cleaning">Professional Cleaning</option>
+                            <option value="consultation">Design Consultation</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sneaker-type">Sneaker Type</label>
+                        <input type="text" id="sneaker-type" name="sneaker-type" placeholder="e.g., Air Force 1, Jordan 1, Yeezy">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Budget Range (ZAR)</label>
+                        <select id="budget" name="budget">
+                            <option value="">Select budget range</option>
+                            <option value="500-1000">R500 - R1,000</option>
+                            <option value="1000-2000">R1,000 - R2,000</option>
+                            <option value="2000-5000">R2,000 - R5,000</option>
+                            <option value="5000+">R5,000+</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Project Details *</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Describe your custom design ideas, restoration needs, or any specific requirements..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="newsletter" checked>
+                            <span class="checkmark"></span>
+                            Send me updates on new designs and promotions
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Quick Contact -->
+            <div class="quick-contact">
+                <h3>Prefer to contact directly?</h3>
+                <div class="quick-links">
+                    <a href="tel:+27712345678" class="quick-link">
+                        <span>📞 Call Us</span>
+                        +27 71 234 5678
+                    </a>
+                    <a href="https://wa.me/27712345678" class="quick-link" target="_blank">
+                        <span>💬 WhatsApp</span>
+                        +27 71 234 5678
+                    </a>
+                    <a href="mailto:info@customkicks.co.za" class="quick-link">
+                        <span>✉️ Email</span>
+                        info@customkicks.co.za
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p><strong>CustomKicks</strong> - Premium Sneaker Customization</p>
+            <p>📍 Johannesburg, South Africa | 📞 +27 71 234 5678</p>
+            <p>&copy; 2024 ST10477114 - All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="./JavaScript/script.js"></script>
+</body>
+</html>
